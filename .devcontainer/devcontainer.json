@@ -17,7 +17,7 @@
             "userUid": "2000",
             "username": "fs"
         },
-        "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/devcontainers/features/docker-in-docker:3": {},
         "ghcr.io/devcontainers/features/git:1": {
             "ppa": "false",
             "version": "latest"
